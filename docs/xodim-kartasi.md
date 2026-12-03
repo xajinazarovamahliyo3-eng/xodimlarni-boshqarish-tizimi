@@ -36,3 +36,9 @@ HR menejer sifatida yangi xodim kartasini kiritmoqchiman, shunda barcha kadrlar 
 - [ ] Majburiy maydonlar to'ldirilmasa karta saqlanmaydi
 - [ ] Har bir xodimga takrorlanmaydigan tabel raqami beriladi (T-0001)
 - [ ] Saqlangan karta xodimlar ro'yxatida darhol ko'rinadi
+
+## Cheklovlar (review natijasida qo'shildi)
+
+- Bir xil F.I.Sh. va tug'ilgan sanaga ega xodim allaqachon bo'lsa, tizim ogohlantiradi: «Bunday xodim mavjud (T-0005). Baribir saqlansinmi?»
+- Tabel raqami 4 xonali; T-9999 dan keyin format T-10000 ko'rinishida davom etadi.
+- Xodimlarni qidirish va filtrlash bu story'ga kirmaydi — u US-02 (#7) da bajariladi.
