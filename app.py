@@ -29,6 +29,6 @@ def ariza_tekshir(boshlanish: date, tugash: date, olingan: int) -> int:
     """
     kunlar = tatil_kunlari(boshlanish, tugash)
     qoldiq = qolgan_kunlar(olingan)
-    if kunlar >= qoldiq:
+    if kunlar > qoldiq:
         raise ValueError(f"so'ralgan {kunlar} kun, qolgan {qoldiq} kun")
     return kunlar
