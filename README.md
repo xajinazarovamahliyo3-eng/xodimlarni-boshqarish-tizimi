@@ -19,6 +19,7 @@ Kadrlar ma'lumoti Excel fayllarda va qog'ozda yuritiladi: ta'til arizalari qog'o
 ## Hujjatlar
 
 - [Loyiha xartiyasi](docs/project-charter.md)
+- [US-01: Xodim kartasi spetsifikatsiyasi](docs/xodim-kartasi.md)
 - [Sprint 1 rejasi (milestone)](https://github.com/xajinazarovamahliyo3-eng/xodimlarni-boshqarish-tizimi/milestone/1)
 
 ## Ish tartibi
