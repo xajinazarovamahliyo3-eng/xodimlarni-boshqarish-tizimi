@@ -19,6 +19,7 @@ Kadrlar ma'lumoti Excel fayllarda va qog'ozda yuritiladi: ta'til arizalari qog'o
 ## Hujjatlar
 
 - [Loyiha xartiyasi](docs/project-charter.md)
+- [US-01: Xodim kartasi spetsifikatsiyasi](docs/xodim-kartasi.md)
 
 ## Ish tartibi
 
