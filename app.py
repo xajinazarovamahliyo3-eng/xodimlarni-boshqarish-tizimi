@@ -10,7 +10,7 @@ def tatil_kunlari(boshlanish: date, tugash: date) -> int:
         raise TypeError("sana datetime.date turida bo'lishi kerak")
     if tugash < boshlanish:
         raise ValueError("tugash sanasi boshlanishdan oldin bo'lishi mumkin emas")
-    return (tugash - boshlanish).days
+    return (tugash - boshlanish).days + 1
 
 
 def qolgan_kunlar(olingan: int, yillik: int = YILLIK_TATIL) -> int:
